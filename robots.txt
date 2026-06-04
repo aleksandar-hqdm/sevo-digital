@@ -1,0 +1,8 @@
+# SEvO (sevo.digital)
+# Staging is served from GitHub Pages with a noindex meta tag on every page.
+# This file is production-ready for the sevo.digital custom domain.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://sevo.digital/sitemap.xml
